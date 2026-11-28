@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Museum &amp; Monumen Tugu Pahlawan Surabaya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigasi -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#beranda" class="brand">
+        <span class="brand-accent">&#9650;</span> MUSEUM TUGU PAHLAWAN
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#beranda">Beranda</a>
+        <a href="#sejarah">Sejarah &amp; Filosofi</a>
+        <a href="#koleksi">Isi Museum</a>
+        <a href="#tokoh">Tokoh</a>
+        <a href="#fakta">Fakta Singkat</a>
+        <a href="#feedback">Kontak &amp; Feedback</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="beranda" data-bg-key="heroBg">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="eyebrow">SURABAYA &bull; 10 NOVEMBER 1945</p>
+      <h1>Saksi Bisu Perjuangan Arek-Arek Suroboyo</h1>
+      <p class="hero-subtitle">
+        Menelusuri jejak keberanian rakyat Surabaya mempertahankan kemerdekaan melalui arsip sejarah, diorama, dan peninggalan autentik di Museum Sepuluh Nopember.
+      </p>
+      <div class="hero-actions">
+        <a href="#sejarah" class="btn btn-primary">Mulai Jelajahi</a>
+        <a href="#koleksi" class="btn btn-outline">Lihat Isi Museum</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sejarah & Filosofi Monumen -->
+  <section class="section" id="sejarah">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">LATAR BELAKANG &amp; ARSITEKTUR</span>
+        <h2>Filosofi Monumen Tugu Pahlawan</h2>
+      </div>
+
+      <div class="philosophy-grid">
+        <div class="philosophy-info">
+          <p class="lead-text">
+            Monumen Tugu Pahlawan didirikan untuk mengenang pertempuran besar pada 10 November 1945 di Surabaya, ketika rakyat dan pejuang bertempur melawan pasukan Sekutu demi mempertahankan kedaulatan Republik Indonesia.
+          </p>
+          <p class="body-text">
+            Di bawah kawasan taman monumen terdapat <strong>Museum Sepuluh Nopember</strong> yang dirancang menyerupai piramida terpendam sedalam 7 meter agar tidak menutupi kemegahan tugu utama setinggi 45 meter.
+          </p>
+
+          <div class="stats-row">
+            <div class="stat-item">
+              <span class="stat-number">45</span>
+              <span class="stat-label">Meter Tinggi</span>
+              <span class="stat-desc">Melambangkan tahun 1945</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">10</span>
+              <span class="stat-label">Lengkungan</span>
+              <span class="stat-desc">Melambangkan tanggal 10</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">11</span>
+              <span class="stat-label">Ruas Tugu</span>
+              <span class="stat-desc">Melambangkan bulan ke-11</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="philosophy-media">
+          <div class="image-frame ratio-3-4">
+            <img src="img/sejarah-arsip.jpg" data-img-key="sejarahArsip" alt="Monumen Tugu Pahlawan Surabaya" />
+          </div>
+          <span class="caption-text">Siluet ikonik paku terbalik Monumen Tugu Pahlawan Surabaya.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Jeda Visual 1: Kutipan Halus & Elegan -->
+  <section class="quote-divider">
+    <div class="container quote-box">
+      <blockquote class="elegant-quote">
+        &ldquo;Merdeka atau Mati!&rdquo;
+      </blockquote>
+      <cite class="quote-author">&mdash; Bung Tomo, Orasi Radio Perjuangan 1945</cite>
+    </div>
+  </section>
+
+  <!-- Eksplorasi Isi Museum -->
+  <section class="section section-alt" id="koleksi">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">ZONA PAMERAN</span>
+        <h2>Apa yang Bisa Dilihat di Dalam Museum?</h2>
+        <p class="section-desc">Klik setiap kartu untuk melihat rincian pengalaman sejarah di tiap zona museum.</p>
+      </div>
+
+      <div class="cards-grid cols-3">
+        <article class="feature-card" data-modal-title="Ruang Diorama &amp; Gugus Patung" data-modal-desc="Menampilkan visualisasi tiga dimensi dan diorama elektronik kronologi peristiwa pertempuran Surabaya, mulai dari insiden perobekan bendera di Hotel Yamato hingga pertempuran sengit 10 November, lengkap dengan narasi audio dan tata cahaya.">
+          <div class="card-img-wrap ratio-4-3">
+            <img src="img/museum-diorama.jpg" data-img-key="museumDiorama" alt="Ruang Diorama Museum Sepuluh Nopember" />
+          </div>
+          <div class="card-body">
+            <h3>Ruang Diorama</h3>
+            <p>Rekonstruksi visual kronologi pertempuran 10 November lengkap dengan tata cahaya dan narasi suara.</p>
+            <span class="card-link">Baca selengkapnya &rarr;</span>
+          </div>
+        </article>
+
+        <article class="feature-card" data-modal-title="Ruang Audio &amp; Koleksi Radio Bung Tomo" data-modal-desc="Pengunjung dapat melihat koleksi perangkat radio bersejarah sekaligus mendengarkan rekaman asli siaran pidato Bung Tomo yang membakar semangat perlawanan Arek-Arek Suroboyo pada tahun 1945.">
+          <div class="card-img-wrap ratio-4-3">
+            <img src="img/museum-audio.jpg" data-img-key="museumAudio" alt="Koleksi Radio Bung Tomo di Museum Sepuluh Nopember" />
+          </div>
+          <div class="card-body">
+            <h3>Ruang Audio Bung Tomo</h3>
+            <p>Mendengarkan rekaman asli siaran radio pembakar semangat perlawanan rakyat Surabaya.</p>
+            <span class="card-link">Baca selengkapnya &rarr;</span>
+          </div>
+        </article>
+
+        <article class="feature-card" data-modal-title="Galeri Artefak &amp; Senjata Pejuang" data-modal-desc="Koleksi benda bersejarah asli seperti pistol Mauser, senjata rampasan perang, bambu runcing, seragam pejuang, serta dokumentasi autentik para tokoh pergerakan di Surabaya.">
+          <div class="card-img-wrap ratio-4-3">
+            <img src="img/museum-artefak.jpg" data-img-key="museumArtefak" alt="Koleksi Senjata Peninggalan Pejuang" />
+          </div>
+          <div class="card-body">
+            <h3>Artefak &amp; Senjata</h3>
+            <p>Koleksi senjata rampasan, bambu runcing, seragam, serta perlengkapan autentik para pejuang.</p>
+            <span class="card-link">Baca selengkapnya &rarr;</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tokoh di Balik Perjuangan -->
+  <section class="section" id="tokoh">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">FIGUR SEJARAH</span>
+        <h2>Tokoh di Balik Perjuangan</h2>
+        <p class="section-desc">Para pemimpin dan penggerak yang berperan besar dalam mempertahankan kedaulatan di Surabaya.</p>
+      </div>
+
+      <div class="cards-grid cols-4">
+        <article class="figure-card">
+          <div class="figure-img-wrap ratio-3-4">
+            <img src="img/tokoh-bung-tomo.jpg" data-img-key="tokohBungTomo" alt="Bung Tomo" />
+          </div>
+          <div class="figure-body">
+            <h3>Bung Tomo</h3>
+            <span class="figure-role">Pemimpin BPRI &amp; Orator Radio</span>
+            <p>Menggerakkan semangat juang rakyat dan pemuda Surabaya melalui siaran radio pemberontakan.</p>
+          </div>
+        </article>
+
+        <article class="figure-card">
+          <div class="figure-img-wrap ratio-3-4">
+            <img src="img/tokoh-gubernur-suryo.jpg" data-img-key="tokohGubernurSuryo" alt="Gubernur Suryo" />
+          </div>
+          <div class="figure-body">
+            <h3>Gubernur Suryo</h3>
+            <span class="figure-role">Gubernur Pertama Jawa Timur</span>
+            <p>Menolak tegas ultimatum Sekutu pada malam 9 November 1945 demi menjaga harga diri bangsa.</p>
+          </div>
+        </article>
+
+        <article class="figure-card">
+          <div class="figure-img-wrap ratio-3-4">
+            <img src="img/tokoh-hasyim-asyari.jpg" data-img-key="tokohHasyimAsyari" alt="K.H. Hasyim Asy'ari" />
+          </div>
+          <div class="figure-body">
+            <h3>K.H. Hasyim Asy'ari</h3>
+            <span class="figure-role">Pencetus Resolusi Jihad</span>
+            <p>Menyerukan fatwa kewajiban membela tanah air pada 22 Oktober 1945 yang menggerakkan ribuan santri.</p>
+          </div>
+        </article>
+
+        <article class="figure-card">
+          <div class="figure-img-wrap ratio-3-4">
+            <img src="img/tokoh-mangoendiprodjo.jpg" data-img-key="tokohMangoendiprodjo" alt="H.R. Mohammad Mangoendiprodjo" />
+          </div>
+          <div class="figure-body">
+            <h3>H.R. Moh. Mangoendiprodjo</h3>
+            <span class="figure-role">Pimpinan BKR Surabaya</span>
+            <p>Berada di garis depan perundingan gencatan senjata serta mengoordinasikan pertahanan kota.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Jeda Visual 2 & Fakta Singkat -->
+  <section class="section section-alt" id="fakta">
+    <div class="container">
+      <div class="quote-box compact-quote">
+        <blockquote class="elegant-quote">
+          &ldquo;Lebih baik kita hancur lebur daripada tidak merdeka.&rdquo;
+        </blockquote>
+        <cite class="quote-author">&mdash; Gubernur Suryo, Pidato Radio 9 November 1945</cite>
+      </div>
+
+      <div class="section-header" style="margin-top: 4rem;">
+        <span class="section-tag">TAHUKAH KAMU?</span>
+        <h2>Fakta Singkat Seputar Kawasan Monumen</h2>
+      </div>
+
+      <div class="cards-grid cols-3">
+        <div class="trivia-card">
+          <span class="trivia-num">01</span>
+          <h3>Bekas Gedung Pengadilan Belanda</h3>
+          <p>Area kompleks Tugu Pahlawan dulunya merupakan lokasi gedung <em>Raad van Justitie</em> (pengadilan tinggi era kolonial) yang hancur akibat pengeboman saat perang.</p>
+        </div>
+
+        <div class="trivia-card">
+          <span class="trivia-num">02</span>
+          <h3>Museum Bawah Tanah</h3>
+          <p>Museum Sepuluh Nopember baru diresmikan pada tahun 2000 dan sengaja dibangun di bawah permukaan tanah agar lanskap tugu tetap lapang dari segala penjuru.</p>
+        </div>
+
+        <div class="trivia-card">
+          <span class="trivia-num">03</span>
+          <h3>Simbol Paku Terbalik</h3>
+          <p>Bentuk linggis atau paku terbalik dengan 10 lengkungan melambangkan keteguhan tekad Arek-Arek Suroboyo yang menghunjam kuat mempertahankan kemerdekaan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Layanan CS & Feedback Website (Khusus Email) -->
+  <section class="section" id="feedback">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">LAYANAN INFORMASI &amp; MASUKAN</span>
+        <h2>Kontak &amp; Feedback Website</h2>
+        <p class="section-desc">
+          Punya saran perbaikan konten sejarah, laporan kendala tampilan, atau pertanyaan seputar informasi di website ini? Hubungi admin kami melalui email.
+        </p>
+      </div>
+
+      <div class="feedback-grid">
+        <!-- Kartu Kontak Email -->
+        <div class="cs-panel">
+          <h3>Layanan Email Admin</h3>
+          <p class="cs-intro">
+            Tim pengelola informasi siap menerima pertanyaan umum, saran pengembangan, maupun koreksi referensi sejarah melalui surat elektronik.
+          </p>
+
+          <div class="cs-list">
+            <div class="cs-item">
+              <span class="cs-label">Email Redaksi &amp; Feedback</span>
+              <a href="mailto:info.tugupahlawan@example.com" id="csEmailLink" class="cs-value">info.tugupahlawan@example.com</a>
+            </div>
+            <div class="cs-item">
+              <span class="cs-label">Jam Respon Email</span>
+              <span class="cs-value muted" id="csHoursText">Senin &ndash; Jumat, 08.00 &ndash; 16.00 WIB</span>
+            </div>
+          </div>
+
+          <a href="mailto:info.tugupahlawan@example.com" id="csDirectBtn" class="btn btn-outline cs-btn">
+            Kirim Email Langsung &#8599;
+          </a>
+        </div>
+
+        <!-- Formulir Feedback -->
+        <form class="feedback-form" id="feedbackForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="senderName">Nama Lengkap</label>
+              <input type="text" id="senderName" name="senderName" placeholder="Contoh: Budi Santoso" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Alamat Email Anda</label>
+              <input type="email" id="senderEmail" name="senderEmail" placeholder="nama@email.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="feedbackCategory">Kategori Masukan</label>
+            <select id="feedbackCategory" name="feedbackCategory">
+              <option value="Saran Konten &amp; Sejarah">Saran Konten &amp; Referensi Sejarah</option>
+              <option value="Laporan Kendala Website">Laporan Kendala / Bug Website</option>
+              <option value="Pertanyaan Informasi">Pertanyaan Seputar Informasi Museum</option>
+              <option value="Lainnya">Apresiasi &amp; Masukan Lainnya</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="feedbackMessage">Pesan atau Feedback Anda</label>
+            <textarea id="feedbackMessage" name="feedbackMessage" rows="4" placeholder="Tuliskan kritik, saran, atau masukan Anda untuk pengembangan website ini..." required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Kirim Feedback via Email</button>
+          </div>
+
+          <div class="feedback-status" id="feedbackStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Ringkas -->
+  <footer class="footer" id="lokasi">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="footer-title">Museum &amp; Monumen Tugu Pahlawan</h3>
+        <p class="footer-text">Pusat dokumentasi sejarah perjuangan 10 November 1945 di Kota Surabaya.</p>
+      </div>
+      <div>
+        <h4 class="footer-heading">Alamat</h4>
+        <p class="footer-text">Jl. Pahlawan, Alun-alun Contong, Kec. Bubutan, Kota Surabaya, Jawa Timur 60174</p>
+      </div>
+      <div>
+        <h4 class="footer-heading">Informasi Umum</h4>
+        <p class="footer-text">Selasa &ndash; Minggu: 08.00 &ndash; 15.00 WIB (Senin Tutup)</p>
+        <a href="https://maps.google.com/?q=Monumen+Tugu+Pahlawan+dan+Museum+Sepuluh+Nopember+Surabaya" target="_blank" rel="noopener noreferrer" class="map-link">
+          Buka di Google Maps &#8599;
+        </a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Informasi Sejarah Museum Tugu Pahlawan Surabaya.</p>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Zona Museum -->
+  <div class="modal-backdrop" id="infoModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="Tutup">&times;</button>
+      <span class="section-tag">DETAIL ZONA MUSEUM</span>
+      <h3 id="modalTitle">Judul Zona</h3>
+      <p id="modalDesc">Deskripsi lengkap zona museum.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
